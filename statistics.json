@@ -1,0 +1,339 @@
+{
+  "Family": {
+    "n": 52,
+    "agree": 52,
+    "excluded": 0,
+    "A_margin": {
+      "Contribution attribution": 19,
+      "External transfer": 15,
+      "Operating function": 9,
+      "Validation reference": 9
+    },
+    "B_margin": {
+      "Contribution attribution": 19,
+      "External transfer": 15,
+      "Operating function": 9,
+      "Validation reference": 9
+    },
+    "p_e": 0.27662721893491127,
+    "kappa": 1.0,
+    "kappa_ci_95": [
+      1.0,
+      1.0
+    ],
+    "classification_counts": {
+      "Contribution attribution": 19,
+      "External transfer": 15,
+      "Operating function": 9,
+      "Validation reference": 9
+    }
+  },
+  "Design": {
+    "n": 52,
+    "agree": 45,
+    "excluded": 0,
+    "A_margin": {
+      "aligned": 25,
+      "partly aligned": 24,
+      "extends beyond retained test": 3
+    },
+    "B_margin": {
+      "aligned": 24,
+      "partly aligned": 25,
+      "extends beyond retained test": 3
+    },
+    "p_e": 0.44711538461538464,
+    "kappa": 0.7565217391304347,
+    "kappa_ci_95": [
+      0.591,
+      0.899
+    ],
+    "classification_counts": {
+      "aligned": 26,
+      "partly aligned": 24,
+      "extends beyond retained test": 2
+    }
+  },
+  "Reporting": {
+    "n": 52,
+    "agree": 47,
+    "excluded": 0,
+    "A_margin": {
+      "extends beyond evidence": 19,
+      "bounded": 33
+    },
+    "B_margin": {
+      "extends beyond evidence": 23,
+      "bounded": 28,
+      "indeterminate": 1
+    },
+    "p_e": 0.5033284023668639,
+    "kappa": 0.806403574087863,
+    "kappa_ci_95": [
+      0.634,
+      0.957
+    ],
+    "classification_counts": {
+      "extends beyond evidence": 19,
+      "bounded": 33
+    }
+  },
+  "Role": {
+    "n": 52,
+    "agree": 42,
+    "excluded": 0,
+    "A_margin": {
+      "direct": 32,
+      "boundary": 4,
+      "diagnostic": 16
+    },
+    "B_margin": {
+      "direct": 29,
+      "boundary": 8,
+      "diagnostic": 15
+    },
+    "p_e": 0.4437869822485207,
+    "kappa": 0.6542553191489363,
+    "kappa_ci_95": [
+      0.423,
+      0.869
+    ],
+    "classification_counts": {
+      "direct": 28,
+      "boundary": 9,
+      "diagnostic": 15
+    }
+  },
+  "Self_correction": {
+    "n": 52,
+    "agree": 45,
+    "excluded": 0,
+    "A_margin": {
+      "no": 48,
+      "yes": 4
+    },
+    "B_margin": {
+      "no": 41,
+      "yes": 11
+    },
+    "p_e": 0.7440828402366864,
+    "kappa": 0.4739884393063586,
+    "kappa_ci_95": [
+      0.136,
+      0.766
+    ],
+    "classification_counts": {
+      "no": 42,
+      "yes": 10
+    }
+  },
+  "kappa_ci_method": {
+    "method": "study_clustered_percentile_bootstrap",
+    "clusters": 40,
+    "resamples": 10000,
+    "seed": 42
+  },
+  "cross": [
+    {
+      "Design": "aligned",
+      "Reporting": "bounded",
+      "n": 19
+    },
+    {
+      "Design": "aligned",
+      "Reporting": "extends beyond evidence",
+      "n": 7
+    },
+    {
+      "Design": "extends beyond retained test",
+      "Reporting": "extends beyond evidence",
+      "n": 2
+    },
+    {
+      "Design": "partly aligned",
+      "Reporting": "bounded",
+      "n": 14
+    },
+    {
+      "Design": "partly aligned",
+      "Reporting": "extends beyond evidence",
+      "n": 10
+    }
+  ],
+  "family_reporting": [
+    {
+      "Family": "Contribution attribution",
+      "Reporting": "bounded",
+      "n": 13
+    },
+    {
+      "Family": "Contribution attribution",
+      "Reporting": "extends beyond evidence",
+      "n": 6
+    },
+    {
+      "Family": "External transfer",
+      "Reporting": "bounded",
+      "n": 11
+    },
+    {
+      "Family": "External transfer",
+      "Reporting": "extends beyond evidence",
+      "n": 4
+    },
+    {
+      "Family": "Operating function",
+      "Reporting": "bounded",
+      "n": 4
+    },
+    {
+      "Family": "Operating function",
+      "Reporting": "extends beyond evidence",
+      "n": 5
+    },
+    {
+      "Family": "Validation reference",
+      "Reporting": "bounded",
+      "n": 5
+    },
+    {
+      "Family": "Validation reference",
+      "Reporting": "extends beyond evidence",
+      "n": 4
+    }
+  ],
+  "reporting_assessments": {
+    "A_family_counts": {
+      "Contribution attribution": {
+        "beyond": 6,
+        "evaluable": 19
+      },
+      "External transfer": {
+        "beyond": 4,
+        "evaluable": 15
+      },
+      "Operating function": {
+        "beyond": 5,
+        "evaluable": 9
+      },
+      "Validation reference": {
+        "beyond": 4,
+        "evaluable": 9
+      }
+    },
+    "A_counts": {
+      "extends beyond evidence": 19,
+      "bounded": 33
+    },
+    "A_evaluable": 52,
+    "B_family_counts": {
+      "Contribution attribution": {
+        "beyond": 8,
+        "evaluable": 19
+      },
+      "External transfer": {
+        "beyond": 4,
+        "evaluable": 15
+      },
+      "Operating function": {
+        "beyond": 6,
+        "evaluable": 9
+      },
+      "Validation reference": {
+        "beyond": 5,
+        "evaluable": 9
+      }
+    },
+    "B_counts": {
+      "extends beyond evidence": 23,
+      "bounded": 28,
+      "indeterminate": 1
+    },
+    "B_evaluable": 52,
+    "paired_disagreements": [
+      {
+        "Relation_ID": "A30.1",
+        "A": "bounded",
+        "B": "extends beyond evidence",
+        "Classification": "bounded"
+      },
+      {
+        "Relation_ID": "A12.1",
+        "A": "bounded",
+        "B": "extends beyond evidence",
+        "Classification": "bounded"
+      },
+      {
+        "Relation_ID": "A40.2",
+        "A": "bounded",
+        "B": "indeterminate",
+        "Classification": "bounded"
+      },
+      {
+        "Relation_ID": "A18.1",
+        "A": "bounded",
+        "B": "extends beyond evidence",
+        "Classification": "bounded"
+      },
+      {
+        "Relation_ID": "A32.1",
+        "A": "bounded",
+        "B": "extends beyond evidence",
+        "Classification": "bounded"
+      }
+    ]
+  },
+  "self_correction_yes_reporting": {
+    "bounded": 5,
+    "extends beyond evidence": 5
+  },
+  "self_correction_disagreements": [
+    {
+      "Relation_ID": "A12.2",
+      "A": "no",
+      "B": "yes",
+      "Classification": "no"
+    },
+    {
+      "Relation_ID": "A13.2",
+      "A": "no",
+      "B": "yes",
+      "Classification": "yes"
+    },
+    {
+      "Relation_ID": "A20.1",
+      "A": "no",
+      "B": "yes",
+      "Classification": "yes"
+    },
+    {
+      "Relation_ID": "A15.1",
+      "A": "no",
+      "B": "yes",
+      "Classification": "yes"
+    },
+    {
+      "Relation_ID": "A24.1",
+      "A": "no",
+      "B": "yes",
+      "Classification": "yes"
+    },
+    {
+      "Relation_ID": "A28.1",
+      "A": "no",
+      "B": "yes",
+      "Classification": "yes"
+    },
+    {
+      "Relation_ID": "A33.3",
+      "A": "no",
+      "B": "yes",
+      "Classification": "yes"
+    }
+  ],
+  "study_multiplicity": {
+    "1": 30,
+    "2": 8,
+    "3": 2
+  }
+}

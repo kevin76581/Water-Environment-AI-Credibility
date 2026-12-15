@@ -1,0 +1,261 @@
+﻿Relation_ID,Field,A,B,Classification
+A35.1,Family,Contribution attribution,Contribution attribution,Contribution attribution
+A35.1,Design,aligned,aligned,aligned
+A35.1,Reporting,extends beyond evidence,extends beyond evidence,extends beyond evidence
+A35.1,Role,direct,direct,direct
+A35.1,Self_correction,no,no,no
+A36.1,Family,Contribution attribution,Contribution attribution,Contribution attribution
+A36.1,Design,partly aligned,partly aligned,partly aligned
+A36.1,Reporting,bounded,bounded,bounded
+A36.1,Role,direct,direct,direct
+A36.1,Self_correction,no,no,no
+A36.2,Family,External transfer,External transfer,External transfer
+A36.2,Design,aligned,aligned,aligned
+A36.2,Reporting,bounded,bounded,bounded
+A36.2,Role,boundary,boundary,boundary
+A36.2,Self_correction,yes,yes,yes
+A01.1,Family,Contribution attribution,Contribution attribution,Contribution attribution
+A01.1,Design,partly aligned,aligned,aligned
+A01.1,Reporting,extends beyond evidence,extends beyond evidence,extends beyond evidence
+A01.1,Role,direct,direct,direct
+A01.1,Self_correction,no,no,no
+A07.1,Family,External transfer,External transfer,External transfer
+A07.1,Design,partly aligned,partly aligned,partly aligned
+A07.1,Reporting,extends beyond evidence,extends beyond evidence,extends beyond evidence
+A07.1,Role,diagnostic,diagnostic,diagnostic
+A07.1,Self_correction,no,no,no
+A04.1,Family,Operating function,Operating function,Operating function
+A04.1,Design,partly aligned,partly aligned,partly aligned
+A04.1,Reporting,extends beyond evidence,extends beyond evidence,extends beyond evidence
+A04.1,Role,diagnostic,diagnostic,diagnostic
+A04.1,Self_correction,no,no,no
+A30.1,Family,Operating function,Operating function,Operating function
+A30.1,Design,aligned,partly aligned,aligned
+A30.1,Reporting,bounded,extends beyond evidence,bounded
+A30.1,Role,direct,direct,direct
+A30.1,Self_correction,no,no,no
+A31.1,Family,Operating function,Operating function,Operating function
+A31.1,Design,partly aligned,partly aligned,partly aligned
+A31.1,Reporting,bounded,bounded,bounded
+A31.1,Role,direct,direct,direct
+A31.1,Self_correction,no,no,no
+A05.1,Family,Validation reference,Validation reference,Validation reference
+A05.1,Design,partly aligned,partly aligned,partly aligned
+A05.1,Reporting,extends beyond evidence,extends beyond evidence,extends beyond evidence
+A05.1,Role,direct,diagnostic,diagnostic
+A05.1,Self_correction,no,no,no
+A12.1,Family,Contribution attribution,Contribution attribution,Contribution attribution
+A12.1,Design,partly aligned,partly aligned,partly aligned
+A12.1,Reporting,bounded,extends beyond evidence,bounded
+A12.1,Role,direct,diagnostic,direct
+A12.1,Self_correction,no,no,no
+A12.2,Family,External transfer,External transfer,External transfer
+A12.2,Design,partly aligned,aligned,aligned
+A12.2,Reporting,bounded,bounded,bounded
+A12.2,Role,direct,boundary,boundary
+A12.2,Self_correction,no,yes,no
+A37.1,Family,Contribution attribution,Contribution attribution,Contribution attribution
+A37.1,Design,extends beyond retained test,extends beyond retained test,extends beyond retained test
+A37.1,Reporting,extends beyond evidence,extends beyond evidence,extends beyond evidence
+A37.1,Role,diagnostic,diagnostic,diagnostic
+A37.1,Self_correction,no,no,no
+A16.1,Family,Contribution attribution,Contribution attribution,Contribution attribution
+A16.1,Design,aligned,aligned,aligned
+A16.1,Reporting,bounded,bounded,bounded
+A16.1,Role,direct,direct,direct
+A16.1,Self_correction,no,no,no
+A38.1,Family,Operating function,Operating function,Operating function
+A38.1,Design,partly aligned,partly aligned,partly aligned
+A38.1,Reporting,bounded,bounded,bounded
+A38.1,Role,direct,boundary,boundary
+A38.1,Self_correction,yes,yes,yes
+A13.1,Family,Contribution attribution,Contribution attribution,Contribution attribution
+A13.1,Design,partly aligned,partly aligned,partly aligned
+A13.1,Reporting,extends beyond evidence,extends beyond evidence,extends beyond evidence
+A13.1,Role,direct,diagnostic,diagnostic
+A13.1,Self_correction,no,no,no
+A13.2,Family,External transfer,External transfer,External transfer
+A13.2,Design,aligned,aligned,aligned
+A13.2,Reporting,extends beyond evidence,extends beyond evidence,extends beyond evidence
+A13.2,Role,direct,boundary,boundary
+A13.2,Self_correction,no,yes,yes
+A34.1,Family,Contribution attribution,Contribution attribution,Contribution attribution
+A34.1,Design,partly aligned,partly aligned,partly aligned
+A34.1,Reporting,bounded,bounded,bounded
+A34.1,Role,direct,direct,direct
+A34.1,Self_correction,no,no,no
+A03.1,Family,Contribution attribution,Contribution attribution,Contribution attribution
+A03.1,Design,partly aligned,partly aligned,partly aligned
+A03.1,Reporting,bounded,bounded,bounded
+A03.1,Role,direct,direct,direct
+A03.1,Self_correction,no,no,no
+A03.2,Family,External transfer,External transfer,External transfer
+A03.2,Design,aligned,aligned,aligned
+A03.2,Reporting,bounded,bounded,bounded
+A03.2,Role,boundary,boundary,boundary
+A03.2,Self_correction,no,no,no
+A02.1,Family,Contribution attribution,Contribution attribution,Contribution attribution
+A02.1,Design,aligned,aligned,aligned
+A02.1,Reporting,bounded,bounded,bounded
+A02.1,Role,direct,direct,direct
+A02.1,Self_correction,no,no,no
+A10.1,Family,External transfer,External transfer,External transfer
+A10.1,Design,aligned,aligned,aligned
+A10.1,Reporting,bounded,bounded,bounded
+A10.1,Role,direct,direct,direct
+A10.1,Self_correction,no,no,no
+A20.1,Family,Validation reference,Validation reference,Validation reference
+A20.1,Design,aligned,partly aligned,aligned
+A20.1,Reporting,bounded,bounded,bounded
+A20.1,Role,direct,direct,direct
+A20.1,Self_correction,no,yes,yes
+A27.1,Family,Operating function,Operating function,Operating function
+A27.1,Design,partly aligned,partly aligned,partly aligned
+A27.1,Reporting,extends beyond evidence,extends beyond evidence,extends beyond evidence
+A27.1,Role,diagnostic,diagnostic,diagnostic
+A27.1,Self_correction,no,no,no
+A06.1,Family,Operating function,Operating function,Operating function
+A06.1,Design,partly aligned,partly aligned,partly aligned
+A06.1,Reporting,extends beyond evidence,extends beyond evidence,extends beyond evidence
+A06.1,Role,diagnostic,diagnostic,diagnostic
+A06.1,Self_correction,no,no,no
+A39.1,Family,External transfer,External transfer,External transfer
+A39.1,Design,partly aligned,partly aligned,partly aligned
+A39.1,Reporting,bounded,bounded,bounded
+A39.1,Role,diagnostic,diagnostic,diagnostic
+A39.1,Self_correction,no,no,no
+A40.1,Family,External transfer,External transfer,External transfer
+A40.1,Design,aligned,aligned,aligned
+A40.1,Reporting,bounded,bounded,bounded
+A40.1,Role,direct,direct,direct
+A40.1,Self_correction,no,no,no
+A40.2,Family,External transfer,External transfer,External transfer
+A40.2,Design,partly aligned,partly aligned,partly aligned
+A40.2,Reporting,bounded,indeterminate,bounded
+A40.2,Role,boundary,boundary,boundary
+A40.2,Self_correction,no,no,no
+A22.1,Family,Validation reference,Validation reference,Validation reference
+A22.1,Design,extends beyond retained test,extends beyond retained test,extends beyond retained test
+A22.1,Reporting,extends beyond evidence,extends beyond evidence,extends beyond evidence
+A22.1,Role,diagnostic,diagnostic,diagnostic
+A22.1,Self_correction,no,no,no
+A21.1,Family,Contribution attribution,Contribution attribution,Contribution attribution
+A21.1,Design,partly aligned,partly aligned,partly aligned
+A21.1,Reporting,bounded,bounded,bounded
+A21.1,Role,direct,direct,direct
+A21.1,Self_correction,no,no,no
+A18.1,Family,Validation reference,Validation reference,Validation reference
+A18.1,Design,partly aligned,partly aligned,partly aligned
+A18.1,Reporting,bounded,extends beyond evidence,bounded
+A18.1,Role,diagnostic,diagnostic,diagnostic
+A18.1,Self_correction,no,no,no
+A19.1,Family,Validation reference,Validation reference,Validation reference
+A19.1,Design,extends beyond retained test,partly aligned,partly aligned
+A19.1,Reporting,bounded,bounded,bounded
+A19.1,Role,diagnostic,diagnostic,diagnostic
+A19.1,Self_correction,yes,yes,yes
+A15.1,Family,External transfer,External transfer,External transfer
+A15.1,Design,aligned,aligned,aligned
+A15.1,Reporting,bounded,bounded,bounded
+A15.1,Role,boundary,boundary,boundary
+A15.1,Self_correction,no,yes,yes
+A11.1,Family,External transfer,External transfer,External transfer
+A11.1,Design,partly aligned,partly aligned,partly aligned
+A11.1,Reporting,extends beyond evidence,extends beyond evidence,extends beyond evidence
+A11.1,Role,direct,direct,direct
+A11.1,Self_correction,yes,yes,yes
+A08.1,Family,External transfer,External transfer,External transfer
+A08.1,Design,partly aligned,partly aligned,partly aligned
+A08.1,Reporting,bounded,bounded,bounded
+A08.1,Role,direct,direct,direct
+A08.1,Self_correction,no,no,no
+A08.2,Family,External transfer,External transfer,External transfer
+A08.2,Design,aligned,aligned,aligned
+A08.2,Reporting,bounded,bounded,bounded
+A08.2,Role,direct,direct,direct
+A08.2,Self_correction,no,no,no
+A09.1,Family,External transfer,External transfer,External transfer
+A09.1,Design,aligned,aligned,partly aligned
+A09.1,Reporting,bounded,bounded,bounded
+A09.1,Role,direct,direct,direct
+A09.1,Self_correction,no,no,no
+A14.1,Family,Contribution attribution,Contribution attribution,Contribution attribution
+A14.1,Design,partly aligned,partly aligned,aligned
+A14.1,Reporting,bounded,bounded,bounded
+A14.1,Role,direct,direct,direct
+A14.1,Self_correction,no,no,no
+A17.1,Family,Validation reference,Validation reference,Validation reference
+A17.1,Design,aligned,aligned,aligned
+A17.1,Reporting,bounded,bounded,bounded
+A17.1,Role,direct,direct,direct
+A17.1,Self_correction,no,no,no
+A23.1,Family,Contribution attribution,Contribution attribution,Contribution attribution
+A23.1,Design,aligned,aligned,aligned
+A23.1,Reporting,bounded,bounded,bounded
+A23.1,Role,direct,direct,direct
+A23.1,Self_correction,no,no,no
+A23.2,Family,Contribution attribution,Contribution attribution,Contribution attribution
+A23.2,Design,aligned,aligned,aligned
+A23.2,Reporting,bounded,bounded,bounded
+A23.2,Role,direct,direct,direct
+A23.2,Self_correction,no,no,no
+A24.1,Family,Contribution attribution,Contribution attribution,Contribution attribution
+A24.1,Design,aligned,aligned,aligned
+A24.1,Reporting,extends beyond evidence,extends beyond evidence,extends beyond evidence
+A24.1,Role,direct,direct,direct
+A24.1,Self_correction,no,yes,yes
+A25.1,Family,Contribution attribution,Contribution attribution,Contribution attribution
+A25.1,Design,aligned,aligned,aligned
+A25.1,Reporting,extends beyond evidence,extends beyond evidence,extends beyond evidence
+A25.1,Role,diagnostic,direct,direct
+A25.1,Self_correction,no,no,no
+A26.1,Family,Contribution attribution,Contribution attribution,Contribution attribution
+A26.1,Design,aligned,aligned,aligned
+A26.1,Reporting,bounded,bounded,bounded
+A26.1,Role,direct,direct,direct
+A26.1,Self_correction,no,no,no
+A26.2,Family,External transfer,External transfer,External transfer
+A26.2,Design,partly aligned,partly aligned,partly aligned
+A26.2,Reporting,extends beyond evidence,extends beyond evidence,extends beyond evidence
+A26.2,Role,diagnostic,diagnostic,diagnostic
+A26.2,Self_correction,no,no,no
+A28.1,Family,Validation reference,Validation reference,Validation reference
+A28.1,Design,aligned,aligned,aligned
+A28.1,Reporting,extends beyond evidence,extends beyond evidence,extends beyond evidence
+A28.1,Role,diagnostic,direct,boundary
+A28.1,Self_correction,no,yes,yes
+A29.1,Family,Validation reference,Validation reference,Validation reference
+A29.1,Design,aligned,aligned,aligned
+A29.1,Reporting,bounded,bounded,bounded
+A29.1,Role,direct,direct,direct
+A29.1,Self_correction,no,no,no
+A29.2,Family,Contribution attribution,Contribution attribution,Contribution attribution
+A29.2,Design,aligned,aligned,aligned
+A29.2,Reporting,bounded,bounded,bounded
+A29.2,Role,direct,direct,direct
+A29.2,Self_correction,no,no,no
+A29.3,Family,Operating function,Operating function,Operating function
+A29.3,Design,partly aligned,extends beyond retained test,partly aligned
+A29.3,Reporting,extends beyond evidence,extends beyond evidence,extends beyond evidence
+A29.3,Role,diagnostic,diagnostic,diagnostic
+A29.3,Self_correction,no,no,no
+A32.1,Family,Contribution attribution,Contribution attribution,Contribution attribution
+A32.1,Design,aligned,aligned,aligned
+A32.1,Reporting,bounded,extends beyond evidence,bounded
+A32.1,Role,direct,direct,direct
+A32.1,Self_correction,no,no,no
+A33.1,Family,Validation reference,Validation reference,Validation reference
+A33.1,Design,aligned,partly aligned,partly aligned
+A33.1,Reporting,extends beyond evidence,extends beyond evidence,extends beyond evidence
+A33.1,Role,diagnostic,direct,diagnostic
+A33.1,Self_correction,no,no,no
+A33.2,Family,Operating function,Operating function,Operating function
+A33.2,Design,partly aligned,partly aligned,partly aligned
+A33.2,Reporting,bounded,bounded,bounded
+A33.2,Role,diagnostic,diagnostic,diagnostic
+A33.2,Self_correction,no,no,no
+A33.3,Family,Operating function,Operating function,Operating function
+A33.3,Design,aligned,aligned,aligned
+A33.3,Reporting,extends beyond evidence,extends beyond evidence,extends beyond evidence
+A33.3,Role,diagnostic,boundary,boundary
+A33.3,Self_correction,no,yes,yes
